@@ -1,0 +1,39 @@
+{
+  "name": "claude-loadout",
+  "version": "0.1.0",
+  "description": "CLI tool for managing Claude Code loadouts - apply, list, and export configurations",
+  "type": "module",
+  "bin": {
+    "claude-loadout": "./dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "cli",
+    "loadout",
+    "mcp",
+    "ai"
+  ],
+  "author": "tomo",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "lz-string": "^1.5.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ]
+}
